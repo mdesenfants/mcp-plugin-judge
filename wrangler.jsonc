@@ -1,0 +1,22 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "mcp-plugin-judge",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "vars": {
+    "PLUGIN_VERSION": "1.2.0",
+    "PLUGIN_DEPLOYED_AT": "",
+    "CORE_ROUTER_URL": ""
+  },
+  "ai": {
+    "binding": "AI"
+  },
+  "d1_databases": [
+    {
+      "binding": "CLEF_DB",
+      "database_name": "mcp-judge-db",
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "migrations"
+    }
+  ]
+}
