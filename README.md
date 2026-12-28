@@ -4,11 +4,15 @@
 
 [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/mdesenfants/mcp-plugin-judge)
 
-## MCP Tools
+## Why It Exists (LLM Guardrail)
 
-- `judge_evaluate` — Evaluate typed `noul` (yes/no), `choice` (enum), or `score` (rubric) questions with 3-band confidence verdicts (`auto_act >= 0.85`, `confirm >= 0.45`, `skip < 0.45`), plus `feedback`, `stats`, and `telemetry`
-- `judge_triage` — Classify raw inbox text/JSON/photos into destination (`memory`, `plane`, `inventory`, `calendar_later`, `ignore`), owner, priority, and urgency
-- `judge_rank` — Pairwise swap-debiased ranking (2–20 items, 1–8 criteria) with cycle-safe beatpath aggregation, cycle detection, and near-tie flags
+Free-form model ratings suffer from positional bias, uncalibrated confidence, and flat inbox dumps. This plugin adds 3-band probability gates, swap-debiased ranking, and telemetry.
+
+## MCP Tools & Examples
+
+- `judge_triage` — `{"input":"Leaky kitchen faucet needs washer"}`
+- `judge_evaluate` — `{"state":"PR diff...","questions":{"safe":{"type":"noul","instructions":"Safe to merge?"}}}`
+- `judge_rank` — `{"items":["Option A","Option B","Option C"],"criteria":"Maintainability and low risk"}`
 
 ## Endpoints
 
